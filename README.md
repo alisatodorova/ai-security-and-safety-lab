@@ -20,4 +20,4 @@ All testing happens in my own lab, on intentionally vulnerable training targets,
 
 ## Follow along on
 
-[LinkedIn](linkedin.com/in/alisa-todorova), [Medium](medium.com/@techalisa), [YouTube](https://www.youtube.com/@TechAlisa), [Instagram](instagram.com/techalisa), [TikTok](tiktok.com/@techalisa), and [Twitter/X](x.com/tech_alisa). 
+[LinkedIn](https://www.linkedin.com/in/alisa-todorova), [Medium](https://www.medium.com/@techalisa), [YouTube](https://www.youtube.com/@TechAlisa), [Instagram](https://www.instagram.com/techalisa), [TikTok](https://www.tiktok.com/@techalisa), and [Twitter/X](https://www.x.com/tech_alisa). 
