@@ -1,12 +1,13 @@
-# AI Security Lab
+# AI Security & Safety Lab
 
-Hands-on notes, code and write-ups from my plan to get job-ready in AI security, on both the red (attack) and blue (defense) side.
+Hands-on notes, code and write-ups from my plan to get job-ready in AI Security, on both the red (attack) and blue (defense) side, and AI Safety.
 
 ## What's in this repo
 
 | Path | What it holds |
 | --- | --- |
-| `week-01/` … `week-12/` | Each week's notes, scripts and attack paths |
+| `week-01/` … `week-12/` | Each week's notes, scripts and attack paths for AI Security|
+| `ai-safety/` | AI Safety projects |
 | `cheatsheet.md` | One line per working technique, grouped by topic |
 | `proof-of-work.md` | Every published write-up and video, with links |
 
